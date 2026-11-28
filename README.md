@@ -2,8 +2,8 @@
 **A high-performance JavaFX implementation of the classic strategy game, powered by GraalVM.**
 
 ### 📖 Project Overview
-Experience Battleships on a grander scale! This **Java desktop application** expands the classic naval combat game with larger grids, more ships, and a modern dual-panel dashboard. \
-Unlike the traditional 10x10 game, Battleships Pro features a **20x20 tactical grid** and **seven unique ships** for deeper strategic gameplay. \
+Experience Battleships on a grander scale with this **Java desktop application** featuring a modern dual-panel dashboard. \
+Battleships Pro replaces the classic 10x10 grid  with a **20x20 grid** and **seven unique ships** for deeper strategic gameplay. \
 Built on an **MVC-inspired architecture**, it uses **GraalVM** to blend a **JavaFX** UI with **Python** and **JavaScript** scripting.
 
 ### ✨ Key Features
