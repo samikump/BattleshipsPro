@@ -7,7 +7,7 @@ Battleships Pro replaces the classic 10x10 grid  with a **20x20 grid** and **sev
 Built on an **MVC-inspired architecture**, it uses **GraalVM** to blend a **JavaFX** UI with **Python** and **JavaScript** scripting.
 
 ### ✨ Key Features
-*   **Expansive 20x20 Grid:** Larger battlefield with seven ships per player, extending gameplay depth and strategic variety.
+*   **Expansive 20x20 Grid:** Larger battlefield with seven ships per player for extended gameplay and deeper strategy.
 *   **Live Battle Situation Dashboard:** Side panel that tracks real-time status updates on active and sunk fleet vessels.
 *   **Dynamic Battle Log:** Color-coded chronological feed that highlights key turning points and game flow.
 *   **Python-Driven AI:** Intelligent opponent logic powered by native Python scripts via GraalVM.
