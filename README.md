@@ -23,5 +23,5 @@ Built on an **MVC-inspired architecture**, it uses **GraalVM** to blend a **Java
 *   Clean and Build the project using Maven.
 *   Run the `Launcher` class to start the game.
 
-TODO: Add sounds for miss, hit a ship and sink a ship (both human and AI) \
+TODO: Add sounds for miss, hit and sink a ship \
 TODO: Add human vs human play
