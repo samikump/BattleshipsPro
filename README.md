@@ -1,5 +1,5 @@
 ## 🎲 Battleships Pro
-**A high-performance JavaFX implementation of the classic strategy game, powered by GraalVM.**
+**A high-performance JavaFX implementation of the classic strategy game, with a twist, powered by GraalVM.**
 
 ### 📖 Project Overview
 Experience Battleships on a grander scale with this **Java desktop application** featuring a dual-panel dashboard. \
